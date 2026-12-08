@@ -1,0 +1,672 @@
+{
+ "version": 1,
+ "starters": [
+  {
+   "name": "No paging",
+   "text": "terminal length 0",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Version / uptime",
+   "text": "show version | include uptime|Version|System image",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Running config",
+   "text": "show running-config",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Save config",
+   "text": "copy running-config startup-config",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Inventory / serials",
+   "text": "show inventory",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Clock & NTP",
+   "text": "show clock detail\nshow ntp associations",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Log (last 50)",
+   "text": "show logging | last 50",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "CPU (top processes)",
+   "text": "show processes cpu sorted | exclude 0.00%",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Memory",
+   "text": "show processes memory sorted | include Processor|Total",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Environment / power",
+   "text": "show environment all",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Users logged in",
+   "text": "show users",
+   "folder": "Cisco – Basics"
+  },
+  {
+   "name": "Interface status",
+   "text": "show interfaces status",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Err-disabled ports",
+   "text": "show interfaces status err-disabled",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "IP interface brief",
+   "text": "show ip interface brief",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Interface descriptions",
+   "text": "show interfaces description",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Interface errors",
+   "text": "show interfaces counters errors",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Trunks",
+   "text": "show interfaces trunk",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Transceivers / optics",
+   "text": "show interfaces transceiver detail",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "PoE usage",
+   "text": "show power inline",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "Port-channels",
+   "text": "show etherchannel summary",
+   "folder": "Cisco – Interfaces"
+  },
+  {
+   "name": "VLANs",
+   "text": "show vlan brief",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "MAC table",
+   "text": "show mac address-table",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Spanning tree summary",
+   "text": "show spanning-tree summary",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "STP root & blocked",
+   "text": "show spanning-tree root\nshow spanning-tree blockedports",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "CDP neighbors",
+   "text": "show cdp neighbors",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "CDP neighbors (detail)",
+   "text": "show cdp neighbors detail",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "LLDP neighbors",
+   "text": "show lldp neighbors",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Stack members",
+   "text": "show switch",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Interface detail (edit port)",
+   "text": "show interfaces GigabitEthernet1/0/1",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Interface config (edit port)",
+   "text": "show running-config interface GigabitEthernet1/0/1",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "STP for a port (edit port)",
+   "text": "show spanning-tree interface GigabitEthernet1/0/1 detail",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "STP topology changes",
+   "text": "show spanning-tree detail | include ieee|occur|from|is exec",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "MAC count per VLAN",
+   "text": "show mac address-table count",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Port counters",
+   "text": "show interfaces counters",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "802.1X / MAB sessions",
+   "text": "show access-session",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "802.1X port detail (edit port)",
+   "text": "show access-session interface GigabitEthernet1/0/1 details",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Device tracking table",
+   "text": "show device-tracking database",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "DHCP snooping",
+   "text": "show ip dhcp snooping",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Port security",
+   "text": "show port-security",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Err-disable recovery",
+   "text": "show errdisable recovery",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Storm control",
+   "text": "show storm-control",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "UDLD neighbors",
+   "text": "show udld neighbors",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "IGMP snooping groups",
+   "text": "show ip igmp snooping groups",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "VTP status",
+   "text": "show vtp status",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "PoE per port (police)",
+   "text": "show power inline police",
+   "folder": "Cisco – Switching"
+  },
+  {
+   "name": "Stack ports",
+   "text": "show switch stack-ports summary",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "StackWise Virtual",
+   "text": "show stackwise-virtual",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "Redundancy (stack / SVL)",
+   "text": "show redundancy",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "Installed software",
+   "text": "show install summary",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "Boot settings",
+   "text": "show boot",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "Licenses",
+   "text": "show license summary",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "CPU / memory / temps",
+   "text": "show platform resources",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "TCAM usage",
+   "text": "show platform hardware fed switch active fwd-asic resource tcam utilization",
+   "folder": "Cisco – Catalyst 9000"
+  },
+  {
+   "name": "Routing table",
+   "text": "show ip route",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "ARP table",
+   "text": "show ip arp",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "OSPF neighbors",
+   "text": "show ip ospf neighbor",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "BGP summary",
+   "text": "show ip bgp summary",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "EIGRP neighbors",
+   "text": "show ip eigrp neighbors",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "HSRP / VRRP",
+   "text": "show standby brief\nshow vrrp brief",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "Access lists",
+   "text": "show access-lists",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "DHCP snooping bindings",
+   "text": "show ip dhcp snooping binding",
+   "folder": "Cisco – Routing"
+  },
+  {
+   "name": "AP summary",
+   "text": "show ap summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP uptime / join",
+   "text": "show ap uptime",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP CDP neighbors",
+   "text": "show ap cdp neighbors",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Client summary",
+   "text": "show wireless client summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Client detail (edit MAC)",
+   "text": "show wireless client mac-address aaaa.bbbb.cccc detail",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "WLANs",
+   "text": "show wlan summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "5 GHz RF summary",
+   "text": "show ap dot11 5ghz summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "2.4 GHz RF summary",
+   "text": "show ap dot11 24ghz summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "6 GHz RF summary",
+   "text": "show ap dot11 6ghz summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Channel / power (5 GHz)",
+   "text": "show ap auto-rf dot11 5ghz",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "RRM groups",
+   "text": "show ap dot11 5ghz group",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Rogue APs",
+   "text": "show wireless wps rogue ap summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Tags & profiles",
+   "text": "show ap tag summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "WLC redundancy (HA)",
+   "text": "show redundancy",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Wireless stats",
+   "text": "show wireless stats client detail",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Controller summary",
+   "text": "show wireless summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Clients on an AP (edit name)",
+   "text": "show wireless client summary | include AP-NAME",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP config (edit name)",
+   "text": "show ap name AP-NAME config general",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP tags (edit name)",
+   "text": "show ap name AP-NAME tag detail",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "WLAN detail (edit SSID)",
+   "text": "show wlan name SSID-NAME",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "2.4 GHz channel / power",
+   "text": "show ap auto-rf dot11 24ghz",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Policy tags",
+   "text": "show wireless tag policy summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Site tags",
+   "text": "show wireless tag site summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "RF tags",
+   "text": "show wireless tag rf summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Policy profiles",
+   "text": "show wireless profile policy summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP join profiles",
+   "text": "show ap join profile summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "RF profiles",
+   "text": "show ap rf-profile summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP join stats",
+   "text": "show wireless stats ap join summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "AP image / pre-download",
+   "text": "show ap image",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Mobility peers",
+   "text": "show wireless mobility summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Country codes",
+   "text": "show wireless country configured",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "HA chassis status",
+   "text": "show chassis",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Installed software",
+   "text": "show install summary",
+   "folder": "Wireless – 9800 WLC"
+  },
+  {
+   "name": "Rogue clients",
+   "text": "show wireless wps rogue client summary",
+   "folder": "Wireless – 9800 WLC Troubleshooting"
+  },
+  {
+   "name": "Client trace to file (edit MAC)",
+   "text": "show logging profile wireless filter mac aaaa.bbbb.cccc to-file bootflash:client-trace.txt",
+   "folder": "Wireless – 9800 WLC Troubleshooting"
+  },
+  {
+   "name": "Radioactive trace on (edit MAC)",
+   "text": "debug wireless mac aaaa.bbbb.cccc",
+   "folder": "Wireless – 9800 WLC Troubleshooting"
+  },
+  {
+   "name": "Deauthenticate client (edit MAC)",
+   "text": "wireless client mac-address aaaa.bbbb.cccc deauthenticate",
+   "folder": "Wireless – 9800 WLC Troubleshooting"
+  },
+  {
+   "name": "Reboot an AP (edit name)",
+   "text": "ap name AP-NAME reset",
+   "folder": "Wireless – 9800 WLC Troubleshooting"
+  },
+  {
+   "name": "No paging",
+   "text": "config paging disable",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "AP summary",
+   "text": "show ap summary",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "Client summary",
+   "text": "show client summary",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "Client detail (edit MAC)",
+   "text": "show client detail aa:bb:cc:dd:ee:ff",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "WLAN summary",
+   "text": "show wlan summary",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "5 GHz radio summary",
+   "text": "show advanced 802.11a summary",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "2.4 GHz radio summary",
+   "text": "show advanced 802.11b summary",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "System info",
+   "text": "show sysinfo",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "Message log",
+   "text": "show msglog",
+   "folder": "Wireless – AireOS WLC (legacy)"
+  },
+  {
+   "name": "AP config",
+   "text": "show capwap client config",
+   "folder": "Wireless – Cisco AP (CLI)"
+  },
+  {
+   "name": "Join status",
+   "text": "show capwap client rcb",
+   "folder": "Wireless – Cisco AP (CLI)"
+  },
+  {
+   "name": "Radio clients",
+   "text": "show dot11 clients",
+   "folder": "Wireless – Cisco AP (CLI)"
+  },
+  {
+   "name": "Controller IP",
+   "text": "show capwap ip config",
+   "folder": "Wireless – Cisco AP (CLI)"
+  },
+  {
+   "name": "Ping (repeat 100)",
+   "text": "ping 8.8.8.8 repeat 100",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "Traceroute",
+   "text": "traceroute 8.8.8.8",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "Find a MAC (edit)",
+   "text": "show mac address-table address aaaa.bbbb.cccc",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "Find an IP in ARP (edit)",
+   "text": "show ip arp | include 10.0.0.1",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "Clear counters",
+   "text": "clear counters",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "Tech-support to flash",
+   "text": "show tech-support | redirect flash:tech.txt",
+   "folder": "Troubleshooting"
+  },
+  {
+   "name": "My IP addresses",
+   "text": "ipconfig",
+   "folder": "Windows"
+  },
+  {
+   "name": "Full IP config",
+   "text": "ipconfig /all",
+   "folder": "Windows"
+  },
+  {
+   "name": "Wi-Fi info",
+   "text": "netsh wlan show interfaces",
+   "folder": "Windows"
+  },
+  {
+   "name": "Nearby Wi-Fi networks",
+   "text": "netsh wlan show networks mode=bssid",
+   "folder": "Windows"
+  },
+  {
+   "name": "Default gateway / routes",
+   "text": "route print -4",
+   "folder": "Windows"
+  },
+  {
+   "name": "DNS lookup (edit name)",
+   "text": "nslookup example.com",
+   "folder": "Windows"
+  },
+  {
+   "name": "Ping gateway",
+   "text": "ping -n 5 (Get-NetRoute -DestinationPrefix 0.0.0.0/0 | Select-Object -First 1).NextHop",
+   "folder": "Windows"
+  },
+  {
+   "name": "Listening ports",
+   "text": "netstat -ano | findstr LISTENING",
+   "folder": "Windows"
+  },
+  {
+   "name": "Serial (COM) ports",
+   "text": "[System.IO.Ports.SerialPort]::GetPortNames()",
+   "folder": "Windows"
+  }
+ ],
+ "macStarters": [
+  {
+   "name": "My IP addresses",
+   "text": "ifconfig | grep 'inet '",
+   "folder": "Mac / Linux"
+  },
+  {
+   "name": "Wi-Fi info",
+   "text": "sudo wdutil info",
+   "folder": "Mac / Linux"
+  },
+  {
+   "name": "Default gateway",
+   "text": "route -n get default",
+   "folder": "Mac / Linux"
+  },
+  {
+   "name": "DNS servers",
+   "text": "scutil --dns | grep nameserver | sort -u",
+   "folder": "Mac / Linux"
+  },
+  {
+   "name": "Listening ports",
+   "text": "lsof -nP -iTCP -sTCP:LISTEN",
+   "folder": "Mac / Linux"
+  },
+  {
+   "name": "Serial ports",
+   "text": "ls /dev/cu.*",
+   "folder": "Mac / Linux"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "name": "betterterm",
+  "productName": "BetterTerm",
+  "version": "1.0.0",
+  "description": "SSH, Telnet and serial terminal for network engineers",
+  "author": "Andrew Merritt",
+  "license": "UNLICENSED",
+  "main": "main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "electron-builder install-app-deps",
+    "dist": "electron-builder --win --x64",
+    "release": "electron-builder --win --x64 --publish always"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/addon-search": "^0.15.0",
+    "@xterm/addon-web-links": "^0.11.0",
+    "@xterm/xterm": "^5.5.0",
+    "electron-updater": "^6.3.9",
+    "node-pty": "^1.1.0",
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.andymerritt.betterterm",
+    "productName": "BetterTerm",
+    "artifactName": "BetterTerm-Setup-${version}.${ext}",
+    "files": [
+      "main/**",
+      "renderer/**",
+      "shared/**",
+      "preload.js",
+      "build/icon.png",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BetterTerm"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "andymerritt07",
+        "repo": "betterterm-windows",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "allowScripts": {
+    "electron@45.6.1": true,
+    "node-pty@1.1.0": true,
+    "@serialport/bindings-cpp@13.0.0": true,
+    "electron-winstaller@5.4.0": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andymerritt07/betterterm-windows.git"
+  }
+}
